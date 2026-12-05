@@ -1,5 +1,7 @@
 # Osobní trenér — studijní kvíz
 
+<img src=".github/project-icon.png" alt="Project icon" width="80" height="80" />
+
 Interaktivní český studijní kvíz pro kompetence profesní kvalifikace
 **Osobní trenér/trenérka ve fitness (74-035-M)**.
 
